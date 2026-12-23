@@ -30,4 +30,4 @@ adb install app/build/outputs/apk/debug/app-debug.apk
 
 ## Licence
 
-No licence has been chosen yet, so all rights are reserved. VLC and VideoLAN are trademarks of their owner.
+[MIT](LICENSE). VLC and VideoLAN are trademarks of their owner.
